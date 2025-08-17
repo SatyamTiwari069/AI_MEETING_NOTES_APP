@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Meeting Notes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body style="max-width: 800px; margin: 24px auto; font-family: sans-serif;">
+  <h1>AI Meeting Notes</h1>
+
+  <section>
+    <h3>1) Transcript</h3>
+    <input id="fileInput" type="file" accept=".txt" />
+    <br><br>
+    <textarea id="transcript" rows="12" style="width:100%;"></textarea>
+  </section>
+
+  <section>
+    <h3>2) Instruction/Prompt</h3>
+    <input id="instruction" type="text" style="width:100%;" placeholder="e.g., Summarize in bullet points for executives" />
+    <br><br>
+    <button id="generateBtn">Generate Summary</button>
+    <span id="genStatus"></span>
+  </section>
+
+  <section>
+    <h3>3) Editable Summary</h3>
+    <textarea id="summary" rows="12" style="width:100%;"></textarea>
+  </section>
+
+  <section>
+    <h3>4) Share via Email</h3>
+    <input id="recipients" type="text" style="width:100%;" placeholder="recipient1@example.com, recipient2@example.com" />
+    <br><br>
+    <input id="subject" type="text" style="width:100%;" placeholder="Email subject (optional)" />
+    <br><br>
+    <button id="sendBtn">Send Email</button>
+    <span id="sendStatus"></span>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
